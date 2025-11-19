@@ -1,0 +1,5 @@
+{
+  "name": "NeuroTrade AI",
+  "description": "An AI-powered cryptocurrency trading simulator that analyzes real-time market patterns to execute autonomous strategies.",
+  "requestFramePermissions": []
+}
